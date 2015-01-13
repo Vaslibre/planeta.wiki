@@ -1,9 +1,10 @@
 Estos son los pasos para realizar la instalación y puesta en marcha del planeta
 
 * Carpeta ```cache``` permisos de escritura.
-* Archivo ```backend.xml``` permiso de escritura
+* Archivo ```backend.xml``` permiso de escritura.
 * Cambiar los valores conforme al sitio en ```include/config.php```.
 * Cambiar valores por lo de su sitio en:
+
     * ```humans.txt```
     * ```info.txt```
     * ```socialmedia.txt```
